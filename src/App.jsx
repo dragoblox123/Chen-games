@@ -7,8 +7,10 @@ function App() {
   return (
   <>
      <Layout>
+      <div className="japa">
       <h1>Página dos baiano</h1>
       <p>bom seja bem vindo a sua cama digital!. durma bem.</p>
+      </div>
      </Layout>
   </>
   )

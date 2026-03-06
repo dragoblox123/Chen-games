@@ -1,4 +1,4 @@
-
+import { Navbar } from "./navbar";
 
 export const Layout = ({ children }) => {
     const layoutStyle = {
@@ -10,18 +10,20 @@ export const Layout = ({ children }) => {
     const mainstyle = {
         flex: '1',
     };
+
     return (
         <div style={layoutStyle}>
-                <nav style={{padding: '1rem' , background: '#eee'  }}>
-                    navbar
-                </nav>
+            <Navbar />
 
-                <main style={mainstyle}>{children}</main>
+            <main style={mainstyle}>{children}</main>
 
-                <footer style={{ padding: '1rem',
-                    background: '#333',
-                    color: 'white'
-                }}> footer dos baiano</footer>
+            <footer style={{
+                padding: '1rem',
+                background: '#333',
+                color: 'white'
+            }}>
+                footer dos baiano
+            </footer>
         </div>
     );
 };
